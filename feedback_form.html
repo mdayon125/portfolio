@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .feedback {
+    max-width: 650px;
+    margin: 5rem auto;
+    padding: 2rem;
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+}
+
+.feedback h2 {
+    font-size: 2rem;
+    color: var(--white);
+    margin-bottom: .5rem;
+}
+
+.feedback p {
+    color: var(--grey);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.input-box {
+    margin-bottom: 1.2rem;
+}
+
+.feedback input,
+.feedback select,
+.feedback textarea {
+    width: 100%;
+    padding: 1rem;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    color: var(--white);
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: .3s;
+}
+
+.feedback input::placeholder,
+.feedback textarea::placeholder {
+    color: var(--grey);
+}
+
+.feedback select {
+    cursor: pointer;
+}
+
+.feedback option {
+    background: var(--card-color);
+    color: var(--white);
+}
+
+.feedback input:focus,
+.feedback select:focus,
+.feedback textarea:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 10px rgba(124, 92, 252, .3);
+}
+
+.feedback textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.feedback button {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 10px;
+    background: var(--purple);
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.feedback button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+@media (max-width: 768px) {
+    .feedback {
+        margin: 3rem 1rem;
+        padding: 1.5rem;
+    }
+}
+    </style>
+</head>
+
+<body>
+    <section class="feedback" id="feedback">
+    <h2>Feedback</h2>
+    <p>I'd love to hear your thoughts. Your feedback helps me improve.</p>
+
+    <form action="https://formspree.io/f/xojolpqz" method="post">
+        <div class="input-box">
+            <input type="text" placeholder="Your Name" required name="user">
+        </div>
+
+        <div class="input-box">
+            <input type="email" placeholder="Your Email" required name="email">
+        </div>
+
+        <div class="input-box">
+            <select required name="rating">
+                <option value="" selected disabled>Overall Experience</option>
+                <option>⭐⭐⭐⭐⭐ Excellent</option>
+                <option>⭐⭐⭐⭐ Good</option>
+                <option>⭐⭐⭐ Average</option>
+                <option>⭐⭐ Poor</option>
+                <option>⭐ Very Poor</option>
+            </select>
+        </div>
+
+        <div class="input-box">
+            <textarea rows="6" placeholder="Write your feedback..." required name="comment"></textarea>
+        </div>
+
+        <button type="submit">Send Feedback</button>
+    </form>
+</section>
+</body>
+</html>

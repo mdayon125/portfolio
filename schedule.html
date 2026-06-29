@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weekly Schedule</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      #schedule {
+        width: 100%;
+        margin: 3rem auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        height: 70px;
+        padding: 0 30px;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+      nav a {
+        text-align: center;
+        text-decoration: none;
+        color: var(--grey);
+        font-weight: 500;
+      }
+      nav a:hover {
+        color: var(--purple);
+        text-decoration: underline;
+        text-underline-offset: 10px;
+      }
+
+      #schedule p {
+        text-align: center;
+        color: var(--grey);
+        margin-bottom: 2rem;
+      }
+
+      #schedule table {
+        width: 100%;
+        border-collapse: collapse;
+        border: 5px solid #7c5cfc;
+      }
+
+      #schedule caption {
+        caption-side: top;
+        color: var(--grey);
+        font-size: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      #schedule th,
+      #schedule td {
+        border: 1px solid var(--border-color);
+        padding: 0.9rem;
+        text-align: center;
+        vertical-align: middle;
+      }
+
+      #schedule th {
+        color: var(--white);
+        font-weight: 600;
+      }
+
+      #schedule td {
+        color: var(--grey);
+      }
+
+      #schedule td:first-child {
+        color: var(--white);
+        font-weight: 600;
+      }
+
+      #schedule strong {
+        color: var(--white);
+      }
+
+      #schedule a {
+        color: var(--purple);
+        text-decoration: none;
+      }
+
+      #schedule a:hover {
+        text-decoration: underline;
+      }
+      #schedule tbody tr:nth-child(even) {
+        background-color: rgba(255, 255, 255, 0.04);
+      }
+      .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <input type="radio" id="dark-radio" name="theme" checked />
+    <input type="radio" id="light-radio" name="theme" />
+
+    <input type="checkbox" id="menu-checkbox" />
+
+    <header>
+      <nav>
+        <a href="index.html#home">Back to Home</a>
+      </nav>
+    </header>
+    <main>
+      <div id="schedule">
+        <h2>Weekly Class Schedule</h2>
+
+        <p>
+          The following table presents my weekly class routine for the current
+          semester at
+          <a href="https://www.bracu.ac.bd" target="_blank" rel="noopener">
+            BRAC University </a
+          >.
+        </p>
+        <div class="table-wrapper">
+          <table>
+            <caption>
+              Summer 2026 Class Schedule
+            </caption>
+
+            <thead>
+              <tr>
+                <th>Time / Day</th>
+                <th>Sunday</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+                <th>Saturday</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td><strong>8:00 AM - 9:20 AM</strong></td>
+
+                <td>
+                  <strong>CSE470 - 11</strong><br />
+                  SADA-09B-12C
+                </td>
+
+                <td>-</td>
+
+                <td>
+                  <strong>CSE470 - 11</strong><br />
+                  SADA-09B-12C
+                </td>
+
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+              </tr>
+
+              <tr>
+                <td><strong>9:30 AM - 10:50 AM</strong></td>
+
+                <td>
+                  <strong>CSE471 - 10</strong><br />
+                  NAST-10A-04C
+                </td>
+
+                <td>-</td>
+
+                <td>
+                  <strong>CSE471 - 10</strong><br />
+                  NAST-10A-04C
+                </td>
+
+                <td>-</td>
+
+                <td>
+                  <strong>HUM101 - 04</strong><br />
+                  MRME-09E-23C
+                </td>
+
+                <td>-</td>
+
+                <td>
+                  <strong>HUM101 - 04</strong><br />
+                  MRME-09E-23C
+                </td>
+              </tr>
+
+              <tr>
+                <td><strong>11:00 AM - 12:20 PM</strong></td>
+
+                <td rowspan="2">
+                  <strong>CSE391 - 01</strong><br />
+                  ADR-FT11-04L
+                </td>
+
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+
+                <td rowspan="2">
+                  <strong>CSE471L - 10</strong><br />
+                  TBA-09F-25L
+                </td>
+              </tr>
+
+              <tr>
+                <td><strong>12:30 PM - 1:50 PM</strong></td>
+
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+              </tr>
+
+              <tr>
+                <td><strong>2:00 PM - 4:50 PM</strong></td>
+
+                <td>-</td>
+
+                <td>-</td>
+
+                <td>
+                  <strong>CSE391L - 01</strong><br />
+                  TBA-FT11-04L
+                </td>
+
+                <td>-</td>
+
+                <!-- colspan demonstration -->
+                <td colspan="3">
+                  <strong>Personal Time</strong><br />
+                  Reserved for self-care, medication, relaxation, enjoying
+                  hobbies, and spending quality time with family and friends.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div id="social-links">
+        <a href="https://github.com/mdayon125">GitHub</a>
+        <a href="https://www.linkedin.com/">LinkedIn</a>
+        <a href="https://www.youtube.com/watch?v=yIdjjiGQ9so">YouTube</a>
+        <a href="https://discord.gg/QYbJWDk6">Discord Server </a>
+      </div>
+      <p id="page-location"></p>
+      <p id="last-modified"></p>
+      <p>© 2026 · Built by me</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

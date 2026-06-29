@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <input type="radio" id="dark-radio" name="theme" checked />
+    <input type="radio" id="light-radio" name="theme" />
+
+    <input type="checkbox" id="menu-checkbox" />
+
+    <header>
+      <nav>
+        <div id="logo">
+          <img src="resources/logo.png" alt="Logo" />
+        </div>
+
+        <ul id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="about_me.html">About Me</a></li>
+        </ul>
+
+        <div id="theme-switch">
+          <span>Theme: </span>
+          <label for="dark-radio">Dark</label>
+          <label for="light-radio">Light</label>
+        </div>
+        <label for="menu-checkbox" id="hamburger-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </nav>
+    </header>
+    <main>
+      <section id="home">
+        <div id="dp-container">
+          <img src="resources/dp.jpeg" alt="Profile Photo" />
+        </div>
+
+        <p id="fullname">MD Ragib Hossain Reza Ayon</p>
+        <h1>
+          I do <span class="purple-text">code</span> and<br />Try to learn
+          something new everytime!
+        </h1>
+
+        <p id="bio">
+          I am an aspiring full-stack developer with a strong interest in
+          backend engineering, cloud technologies, and intelligent systems.
+          Alongside web development using the MERN stack, I enjoy working on
+          robotics, IoT, and AI projects that address real-world challenges
+          through technology.
+        </p>
+
+        <div id="buttons">
+          <a href="schedule.html" class="main-btn">My Schedules</a>
+          <a href="CSE 391- Assignment 1 V2.pdf" class="cv-btn">Download CV</a>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>I'm Skilled In</h2>
+        <p class="section-desc">Tools and technologies that I use every day.</p>
+        <div class="skills-grid">
+          <div class="skill-card">🐍<br />Python</div>
+          <div class="skill-card">🗄️<br />MySQL</div>
+          <div class="skill-card">🟨<br />JavaScript</div>
+          <div class="skill-card">🤖<br />Robotics</div>
+          <div class="skill-card">🐧<br />Linux</div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>My Achievements</h2>
+        <p class="section-desc">Some things I've built.</p>
+        <div class="projects-grid">
+          <div class="project-card">
+            <span class="project-tag">1st position</span>
+            <h3>Train fire and accident prevention system</h3>
+            <p>
+              Smart train safety solution using sensors to detect fire and
+              emergency situations in real time. Enables rapid alerts and
+              preventive action to minimize damage and protect lives.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Bcsir Science fair Joypurhat 2024</span>
+              <span class="tech-tag">Iot</span>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <span class="project-tag">2nd Position</span>
+            <h3>Reptico Spy Robot</h3>
+            <p>
+              Designed & Developed a compact surveillance robot with wireless
+              camera streaming, Network jamming and remote navigation. Designed
+              for real-time monitoring in hazardous or hard-to-reach areas,
+              supporting security and emergency response operations.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Bcsir Science fair Joypurhat 2024</span>
+              <span class="tech-tag">Rover</span>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <span class="project-tag">1st position</span>
+            <h3>Home Automation & Safety System</h3>
+            <p>
+              Developed an IoT-based smart home system that automates household
+              appliances while enhancing residential safety. The system
+              integrates fire detection sensors, real-time mobile alerts, remote
+              control, and a safe-exit guidance mechanism for emergency
+              situations.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">District level Science fair 2025</span>
+              <span class="tech-tag">Automation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="padding: 80px 20px">
+        <section id="quote">
+          <blockquote>
+            "If you are good at something, never do it for free."
+          </blockquote>
+          <p>— JOKER</p>
+        </section>
+        <h2>Get In Touch</h2>
+        <p class="section-desc">
+          Open to freelance, full-time roles, and collaborations. I reply within
+          24 hours.
+        </p>
+        <a href="mailto:mdayon125@gmail.com" class="main-btn">Hire Me →</a>
+        <a href="feedback_form.html" target="_blank" class="main-btn" style="margin-left: 10px"
+          >Feedback Form</a
+        >
+      </section>
+    </main>
+
+    <footer>
+      <div id="social-links">
+        <a href="https://github.com/mdayon125">GitHub</a>
+        <a href="https://www.linkedin.com/">LinkedIn</a>
+        <a href="https://www.youtube.com/watch?v=yIdjjiGQ9so">YouTube</a>
+        <a href="https://discord.gg/QYbJWDk6">Discord Server </a>
+      </div>
+      <p id="page-location"></p>
+      <p id="last-modified"></p>
+      <p>
+        © 2026 Ayon. Designed and developed with passion. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

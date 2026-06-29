@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px 0px;
+      }
+      #intro {
+        width: 80vw;
+        color: var(--grey);
+        text-align: center;
+        /* background-color: white; */
+      }
+      #list-container {
+        width: 90%;
+        margin: 4rem auto;
+        display: flex;
+        gap: 3rem;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-wrap: wrap;
+      }
+
+      #list-container section {
+        flex: 1;
+        min-width: 300px;
+      }
+
+      #list-container h2 {
+        color: var(--white);
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid var(--purple);
+      }
+
+      #list-container ol,
+      #list-container ul {
+        color: var(--grey);
+        padding-left: 1.5rem;
+        line-height: 1.8;
+      }
+
+      #list-container li {
+        margin-bottom: 0.6rem;
+      }
+
+      #list-container li::marker {
+        color: var(--purple);
+      }
+
+      @media (max-width: 768px) {
+        #list-container {
+          flex-direction: column;
+          gap: 2rem;
+        }
+
+        #list-container section {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <input type="radio" id="dark-radio" name="theme" checked />
+    <input type="radio" id="light-radio" name="theme" />
+
+    <input type="checkbox" id="menu-checkbox" />
+
+    <header>
+      <nav>
+        <div id="logo">
+          <img src="resources/logo.png" alt="Logo" />
+        </div>
+
+        <ul id="nav-links">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#project">Achievements</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="about_me.html">About Me</a></li>
+        </ul>
+
+        <div id="theme-switch">
+          <span>Theme: </span>
+          <label for="dark-radio">Dark</label>
+          <label for="light-radio">Light</label>
+        </div>
+        <label for="menu-checkbox" id="hamburger-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </nav>
+    </header>
+    <main>
+      <p id="intro">
+        I am a passionate Computer Science student with a strong interest in web
+        development, software engineering, and emerging technologies.Currently
+        studying at Brac University. I
+        enjoy transforming ideas into clean, functional, and user-friendly web
+        applications using HTML, CSS, JavaScript, and modern development
+        practices. Beyond web development, I love exploring robotics, IoT, and
+        AI-powered solutions that solve real-world problems. I believe in
+        continuous learning and constantly challenge myself by building projects
+        that improve my technical and problem-solving skills. My goal is to
+        create impactful digital experiences while growing as a developer and
+        contributing to innovative projects that make a meaningful difference in
+        people's lives.
+      </p>
+
+      <div id="list-container">
+        <section>
+          <h2>Top rated Self help books</h2>
+          <ol>
+            <li>Think and grow rich</li>
+            <li>The things you can see only when you slow down</li>
+            <li>Surrounded by idiots</li>
+            <li>Love for imperfect things</li>
+            <li>Rich dad poor dad</li>
+            <li>How to talk to anyone</li>
+            <li>Can we be strangers again?</li>
+          </ol>
+        </section>
+
+        <section id="dislikes">
+          <h2>Things I Dislike</h2>
+
+          <ul>
+            <li>Leaving projects unfinished.</li>
+            <li>Poorly organized and unreadable code.</li>
+            <li>Missing deadlines without a valid reason.</li>
+            <li>Copying solutions without understanding them.</li>
+            <li>Giving up on challenging problems too quickly.</li>
+            <li>Ignoring clean UI and user experience.</li>
+            <li>
+              Wasting time on repetitive manual tasks that can be automated.
+            </li>
+            <li>Working without proper planning or documentation.</li>
+          </ul>
+        </section>
+      </div>
+      <section id="meme" style="padding-top: 0px">
+        <h3 style="margin-bottom: 20px; font-size: 3vw">
+          Just a visual representation of how I meet my deadlines !
+        </h3>
+        <img
+          src="https://media.giphy.com/media/YQitE4YNQNahy/giphy.gif"
+          alt="Hacker"
+          style="width: 60vw"
+        />
+      </section>
+    </main>
+
+    <footer>
+      <p id="page-location"></p>
+      <p id="last-modified"></p>
+      <p>
+        © 2026 Ayon. Designed and developed with passion. All rights reserved.
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
